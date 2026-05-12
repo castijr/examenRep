@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p.parrafojustificado {
+            text-align: justify;
+        }*/
+
+        /* p#parrafocentradoysubrayado {
+            text-align: center;
+            text-decoration: underline;
+        }*/
+
+        /* .parrafocentrado {
+            text-align: center;
+        }*/
+
+        /** {
+            color: orange;
+            ---------------------el * sirve para todos los elementos
+        }*/
+
+        .centrar {
+            text-align: center;
+        }
+
+        .subrayar {
+            text-decoration: underline;
+        }
+
+        /*h1+p{
+            color: blue; --------------------el que va justo despues de h1 
+        }*/
+        /* h1~p{
+            color: red; -----------------------el que va despued de h1 y es hermano 
+        }*/
+        div#grande p {
+            /*------------------la # esta pensada para utilizarse una unica vez con id*/
+            font-size: 15pt;
+        }
+
+        h1 {
+            border: 1px solid;
+        }
+
+        h1,
+        h2 {
+            font-family: Impact;
+            color: hsla(49, 84%, 45%, 0.5);
+        }
+
+        h1.subrayar,
+        h1.cursiva {}
+
+        div p {
+            background-color: yellow;
+            /*--------------------------cualquier parrafo dentro de un div se le aplica la propiedad*/
+        }
+
+        div>p {
+            background-color: aqua;
+            /*------------------------parrafo hijo directo de div*/
+        }
+
+        form div#grande p {
+            background-color: brown;
+        }
+
+        body {
+            background-image: url(PLAYAS-DEL-MAR-MENOR.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 class="centrar subrayar">titulo</h1>
+    <p class="centrar subrayar">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam maxime reprehenderit
+        doloribus, amet repellendus odio aut. Architecto eveniet aliquam facere? Aliquid ipsa magni perspiciatis vero
+        quidem. Illum ipsum voluptate rem!</p>
+    <p class="parrafojustificado">Possimus, fuga. Veritatis nulla tempora consequatur quas harum enim labore vero
+        distinctio eos voluptatem at quisquam, velit expedita reprehenderit molestiae sequi ullam, sint aliquid quae
+        optio saepe deserunt quia? Sed.</p>
+    <p>Officia ullam voluptatibus veritatis nisi ducimus nesciunt consectetur totam, repudiandae quasi nihil! Iure, nemo
+        quo doloribus eum dolorum autem obcaecati quidem facere ex, quis fuga adipisci dolor consequuntur sequi?
+        Molestias!</p>
+    <p id="parrafocentradoysubrayado">Ratione magnam eveniet officia non impedit blanditiis quos! Ipsa nam consectetur
+        libero natus numquam
+        reprehenderit at, vel, ut sint quisquam, inventore laboriosam sunt unde ipsam quis veritatis tempore hic? Ullam.
+    </p>
+    <p style="text-align: right; color: red;">Eius magni molestias officiis, in quisquam nostrum illum esse facilis
+        nesciunt dignissimos? Est ipsa nihil nobis maxime culpa, ullam laborum officia consequuntur pariatur numquam
+        amet quis cupiditate sequi fugit velit.</p>
+
+    <h1>Titulo 1</h1>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Vel sed esse perspiciatis, impedit atque mollitia modi
+        a saepe natus illo similique iste molestias commodi deleniti aspernatur vitae consectetur? Cupiditate, ducimus.
+    </p>
+    <h1>Titulo 2</h1>
+    <p>Deserunt quod asperiores voluptatum minus rerum, aliquid libero eos nesciunt unde, illum maxime amet nisi, ipsa
+        soluta nam hic molestiae aperiam incidunt qui earum neque. Accusamus repudiandae velit sunt quam!</p>
+    <p>Eveniet porro deleniti deserunt cum ipsam ratione eius! Nemo totam aut asperiores. Error nisi expedita ipsam ex
+        omnis, itaque quod quibusdam illum at accusamus mollitia quasi non nostrum? Nostrum, repellat?</p>
+    <p>Quibusdam cum ad quam? Mollitia, inventore quo porro commodi unde, officiis ab non magnam fuga accusamus incidunt
+        quae delectus impedit quaerat qui. Non asperiores, aperiam dolor corrupti similique nulla impedit?</p>
+    <p>Quis rem ullam velit optio mollitia commodi eligendi sapiente ab non! Eveniet iusto cupiditate, porro soluta
+        ratione est possimus earum facilis facere fuga fugiat. Ipsam in odio earum porro. Ipsa!</p>
+
+    <form action="">
+        <div id="grande">
+            <u>
+                <p>parrafo 1</p>
+            </u>
+        </div>
+
+        <div>
+            <p>
+
+            </p>
+        </div>
+    </form>
+
+    <div>
+        <p>parrafo 2</p>
+    </div>
+
+</body>
+
+</html>
